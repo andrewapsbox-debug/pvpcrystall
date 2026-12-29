@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autoobsidian",
+  "version": "1.0.0",
+  "name": "Auto Obsidian",
+  "description": "Ставит обсидиан, если кристалл Края некуда поставить",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.autoobsidian.AutoObsidian"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
